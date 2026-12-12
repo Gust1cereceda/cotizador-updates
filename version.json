@@ -1,5 +1,5 @@
 {
-  "version": "1.0.10",
-  "url_exe": "https://github.com/Gust1cereceda/cotizador-updates/releases/download/v1.0.10/Instalar_Cotizador_Express_v1.0.10.exe",
-  "changelog": "Nuevo sistema de exportación e importación portable (.json) de configuración del Radar: respaldo y transferencia de perfiles de búsqueda, listas negras y ajustes de planificación con soporte multi-empresa, modo plantilla compartida y protección total del Ticket API."
+  "version": "1.0.11",
+  "url_exe": "https://github.com/Gust1cereceda/cotizador-updates/releases/download/v1.0.11/Instalar_Cotizador_Express_v1.0.11.exe",
+  "changelog": "Mejora en la estabilidad de la aplicación ante finalizaciones de sesión repentinos"
 }
